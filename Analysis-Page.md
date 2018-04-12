@@ -19,8 +19,9 @@ There are three basic levels of navigation within a data-set. The visualization 
 Plugins come with their own conversion method and open in a new window that gets sent the resulting data.
 ## Profile Loader
 The profile loader uses the ``renderer.listselect.js`` renderer for the UI. It queries the ``http://api.mg-rast.org/search`` resource with the authentication of the currently logged in user. In addition there is a data source selector. The result list is the used to issue calls to the ``profile`` resource of the API.
-The profiles 
+The profiles are compressed into a memory saving format that can still be quickly parsed. The function and taxonomy ids from the profile are joined with ``,`` so not too many memory consuming arrays have to be created. The functions and taxonomy ids can be matched against the id -> string mapping loaded on page load.
 ## Data Container
+A data container represents a single analysis. It contains the metadata that defines the analysis, e.g. the data set ids and metadata, selected data sources and cutoffs. It also has the current visualization data (including settings) and the data matrix for the current settings.
 ## Matrix Manipulation
 ## Visualization
 ## Export
