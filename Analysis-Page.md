@@ -23,6 +23,8 @@ The profiles are compressed into a memory saving format that can still be quickl
 ## Data Container
 A data container represents a single analysis. It contains the metadata that defines the analysis, e.g. the data set ids and metadata, selected data sources and cutoffs. It also has the current visualization data (including settings) and the data matrix for the current settings.
 ## Matrix Manipulation
+The ``retina.js`` module offers a set of matrix manipulation functions that are used for performing normalization, log and histogram calculations on the matrix created by ``container2matrix``.
 ## Visualization
+Most of the visualizations, with the exception of the table and the matrix view, are generated via the ``svg2.js`` module. It contains high level functions for generating graphs. The visualization functions can perform adjustments based on the data and the changes from the control panel in the UI. The graphics are controlled via the ``visualizationMapping`` and the changes are executed by the ``visualization`` method.
 ## Export
 ## Plugins
