@@ -19,6 +19,7 @@ There are three basic levels of navigation within a data-set. The visualization 
 Plugins come with their own conversion method and open in a new window that gets sent the resulting data.
 ## Profile Loader
 The profile loader uses the ``renderer.listselect.js`` renderer for the UI. It queries the ``http://api.mg-rast.org/search`` resource with the authentication of the currently logged in user. In addition there is a data source selector. The result list is the used to issue calls to the ``profile`` resource of the API.
+The profiles 
 ## Data Container
 ## Matrix Manipulation
 ## Visualization
