@@ -27,4 +27,5 @@ The ``retina.js`` module offers a set of matrix manipulation functions that are 
 ## Visualization
 Most of the visualizations, with the exception of the table and the matrix view, are generated via the ``svg2.js`` module. It contains high level functions for generating graphs. The visualization functions can perform adjustments based on the data and the changes from the control panel in the UI. The graphics are controlled via the ``visualizationMapping`` and the changes are executed by the ``visualization`` method.
 ## Export
+The export functions take the data container as input and create the different formats for export. CSV and BIOM export take the data matrix and map the functional and taxonomic id against the textual strings. The FASTA export uses the MD5 information and sends a POST request to the API for the FASTA download. The image exports take the visualization information that is also stored in the data container and uses the retina image export function for the different graphical output formats (currently SVG and PNG).
 ## Plugins
