@@ -30,9 +30,9 @@ Most of the visualizations, with the exception of the table and the matrix view,
 The export functions take the data container as input and create the different formats for export. CSV and BIOM export take the data matrix and map the functional and taxonomic id against the textual strings. The FASTA export uses the MD5 information and sends a POST request to the API for the FASTA download. The image exports take the visualization information that is also stored in the data container and uses the retina image export function for the different graphical output formats (currently SVG and PNG).
 ## Plugins
 A plugin requires a data conversion method and some description data. The conversion method is passed data container and then creates the data format required for the plugin. The plugin widget must be called ``widget.plugin_PLUGINNAME.js`` and will be called on a new instance of ``plugin.html``. The page automatically has stm enabled which is initialized with the attributes
-  * **plugin**
+  * **plugin**  
     the name of the plugin  
-  * **info**
+  * **info**  
     a data structure containing the author and publication link that is automatically put into the header  
-  * **transfer**
+  * **transfer**  
     the data for the plugin  
