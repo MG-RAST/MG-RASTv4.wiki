@@ -31,8 +31,8 @@ The export functions take the data container as input and create the different f
 ## Plugins
 A plugin requires a data conversion method and some description data. The conversion method is passed data container and then creates the data format required for the plugin. The plugin widget must be called ``widget.plugin_PLUGINNAME.js`` and will be called on a new instance of ``plugin.html``. The page automatically has stm enabled which is initialized with the attributes
 **plugin**  
-  - the name of the plugin  
+  the name of the plugin  
 **info**  
-  - a data structure containing the author and publication link that is automatically put into the header  
+  a data structure containing the author and publication link that is automatically put into the header  
 **transfer**  
-  - the data for the plugin  
+  the data for the plugin  
