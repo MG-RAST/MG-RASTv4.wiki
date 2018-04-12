@@ -39,3 +39,5 @@ A plugin requires a data conversion method and some description data. The conver
 
 **transfer**  
   the data for the plugin  
+## Recipes
+When the analysis page is called with a recipe parameter, it shows a different UI. The number parameter that is the value of the cgi parameter recipe is the recipe index. Recipe definitions are stored in the ``data/recipes`` directory. They define which controls should be available, what defaults should be shown for the filters and other settings along with a textual description of what the user should do. The recipe UI has a feature to reset to its initial state and an option to extend to the advanced filter and visualization UI.
